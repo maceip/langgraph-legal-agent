@@ -1,5 +1,23 @@
-langgraph>=0.2.0
-langchain>=0.2.0
-langchain-openai>=0.1.0
-python-docx>=1.0.0
-pypdf>=4.0.0
+# LangGraph and LangChain (Jan 2026)
+langgraph>=0.3.0
+langchain>=0.3.15
+langchain-openai>=0.3.0
+langchain-community>=0.3.0
+
+# Document processing
+python-docx>=1.1.0
+pypdf>=5.0.0
+unstructured>=0.16.0
+
+# OpenTelemetry tracing
+opentelemetry-api>=1.30.0
+opentelemetry-sdk>=1.30.0
+opentelemetry-exporter-otlp>=1.30.0
+opentelemetry-instrumentation-langchain>=0.30.0
+
+# Vector search (optional)
+langchain-pinecone>=0.2.0
+
+# API
+fastapi>=0.115.0
+uvicorn>=0.34.0
